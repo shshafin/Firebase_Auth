@@ -6,7 +6,7 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBsoKMEMdIurfWzJBgXt_vrZ7kOqG6205E",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: "fir-auth-613f3.firebaseapp.com",
   projectId: "fir-auth-613f3",
   storageBucket: "fir-auth-613f3.appspot.com",
